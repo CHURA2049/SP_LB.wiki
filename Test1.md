@@ -1,4 +1,4 @@
-#### [Тест 1_1](https://github.com/CHURA2049/SP_LB/wiki/_new)
+#### [Тест 1_1](https://github.com/CHURA2049/SP_LB/wiki/Test1_1)
 ### Заголовок 1
 ``print (f)``
 
